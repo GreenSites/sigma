@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+     font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.twotitle{
+text-align: center;
+font-size: 28px;
+margin-bottom: 20px;
+
+}
+.header{
+width: 100%;
+height: 100vh;
+ background: linear-gradient( #DB7E7E , #FFC997);;
+position: relative;
+overflow: hidden;
+}
+.container{
+
+    width: 900px; 
+    margin: auto;
+    padding:   100px 10px;
+}
+.circle1{
+
+    width: 16%;
+    position: absolute;
+    top: -5%;
+    left: -5%;
+
+}
+.circle2{
+
+    width: 16%;
+    position: absolute;
+    top: 0%;
+    right: 0%;
+
+}
+.circle3{
+
+    width: 35%;
+    position: absolute;
+    bottom: -5%;
+    left: -5%;
+
+}
+.octagon{
+
+    width: 7%;
+    position: absolute;
+    bottom: 27%;
+   right:20%;
+
+}
+.triangle{
+
+    width: 6%;
+    position: absolute;
+    top: 15%;
+    left: 45%;
+
+}
+.circledashedborder{
+
+    width: 16%;
+    position: absolute;
+    bottom: -5%;
+    right: -3%;
+
+}
+.cirbor{
+
+    width: 5%;
+    position: absolute;
+    bottom: 0%;
+    left: 20%;
+
+}
+.headtext{
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+text-align: center;
+}
+h1{
+color: rgb(255, 255, 255);
+font-size: 75px;
+text-shadow:10px 10px 0px #E06161;
+
+}
+.oval-button {
+
+  background-color: #E06161; /* Example background color */
+  color: white; /* Example text color */
+  border: none;
+  border-radius: 25px; /* Half of the height (50px / 2) */
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 10px 30px ; /* Optional: adjust padding for text */
+  text-decoration: auto;
+  box-shadow: 10px 10px 0px white;
+
+}
+.oval-button:hover{
+transform: translate(10px, 10px);
+box-shadow: 0px 0px 0px white;
+}
+
+
+
+
+
+
+.menu{
+    background-color: black;
+    height: 70px;
+    line-height:70px ;
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+z-index: 10000;
+
+
+}
+.menu-links{
+
+float: right;
+
+}
+.menu-links a{
+text-decoration: none;
+color:white ;
+margin-right: 15px;
+}
+.menu img{
+margin-top: 10px;
+margin-left: 10px;
+
+
+}
+.menu-links a:hover{
+    color: orange;
+}
+
+
+
+
+
+
+.make{
+
+    background: linear-gradient(7deg, #DB7E7E 18.07%, #FFC997 70%, #FFFFFF 70%);
+}
+.make-rasnisa{
+    background-color: white;
+ box-shadow: 10px 10px 0px #DB7E7E;
+    padding: 20px;
+    border-radius: 20px;
+}
+.makeleft{
+width: 49%;
+display: inline-block;
+vertical-align: top;
+}
+.makeright{
+display: inline-block;
+width: 49%;
+}
+.makeright img{
+
+    width: 100%;
+}
+.iconmenu{
+
+    background: linear-gradient(340.62deg, #FFFFFF 45.63%, #DB7F7E 45.64%);
+}
+.iconcard{
+display: inline-block;
+vertical-align: top;
+width: 28%;
+margin: 20px;
+background-color: #ffffff;
+padding: 20px;
+border-radius: 20px;
+text-align: center;
+border: 2px solid  #E06161 ;
+
+
+}
+.iconcard h3{
+margin-top: 20px;
+margin-bottom: 20px;
+}
+.iconcard  hr{
+
+    background: linear-gradient(340.62deg, #FFFFFF 45.63%, #DB7F7E 45.64%);
+    height: 3px;
+    margin: auto;
+    margin-bottom: 20px;
+    background: linear-gradient(300deg,#fb0000,#fb8400,#fbf500,#21fb00,#00f5fb,#0043fb,#b000fb);
+  background-size: 420% 420%;
+  animation: gradient-animation 7s ease infinite;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.good-card{
+    border: 7px solid rgb(250, 110, 59);
+    border-radius:7px ;
+    width: 500px;
+    padding: 20px;
+    box-shadow: 10px 10px 0px #ffaa49;
+    margin: 20px auto;
+    background-color: white;
+
+}
+.gc2{
+transform: translateX(100px);
+
+
+}
+.good-img1{
+position: absolute;
+top: 0;
+left: 0;
+width: 15%;
+}
+.good{
+position: relative;
+
+}
+.good-img2{
+position: absolute;
+bottom: 0;
+right: 0;
+width: 30%;
+
+}
+.good-card ul{
+
+    margin-left: 20px;
+}
+.img-sigma{
+width: 49%;
+border:7px solid rgb(255, 195, 84) ;
+border-radius: 10px;
+
+}
+.contact{
+
+    width: 100%;
+
+ background: linear-gradient( #DB7E7E , #FFC997);;
+position: relative;
+overflow: hidden;
+text-align: center;
+}
