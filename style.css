@@ -22,7 +22,7 @@ overflow: hidden;
 }
 .container{
 
-    width: 900px; 
+    max-width: 900px; 
     margin: auto;
     padding:   100px 10px;
 }
@@ -273,4 +273,78 @@ border-radius: 10px;
 position: relative;
 overflow: hidden;
 text-align: center;
+}
+@media(max-width:1000px){
+h1{
+font-size: 50px;
+
+}
+.good-img1{
+display: none;
+
+
+}
+
+
+.good-img2{
+display: none;
+
+}
+
+
+}
+
+
+
+
+
+
+@media(max-width:870px){
+    .menu{
+        height: fit-content;
+        line-height: 30px;
+    }
+    .menu img{
+        width: 50px; ;
+
+    }
+  .iconcard img{
+
+    width: 90%;
+  }
+  .iconcard{
+
+    width: 28%;
+    margin:8px;
+  }
+
+
+}
+@media(max-width:730px){
+.makeleft{
+width: 80%;
+display: block;
+vertical-align: top;
+margin: auto;
+}
+.makeright{
+display: block;
+width: 80%;
+margin: auto;
+}
+  .iconcard{
+width: 51%;
+margin: 21px auto;
+display: block;
+  }
+.gc2{
+transform: translateX(0px);
+
+
+}
+.good-card{
+
+    width: 45%;
+}
+
 }
